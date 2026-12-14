@@ -91,6 +91,13 @@ header{
     height: auto;
     object-fit: cover;
     display: block;
+    transition: transform 0.3s ease;
+}
+
+/* Image Hover Effect */
+#gallery img:hover {
+    transform: scale(1.05);
+    cursor: pointer;
 }
 #gallery figure{
     text-align: center;

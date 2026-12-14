@@ -84,16 +84,121 @@
         <figcaption>Traveling to new places</figcaption>
     </figure>
         </section>
-        <article id="lit">
-            <h2>An Excerpt from Frankenstein</h2>
-            <div>
-                <p>The moon had disappeared from the night, and again, with a lessened form, showed itself, while I still remained in the forest. My sensations had by this time become distinct, and my mind received every day additional ideas. My eyes became accustomed to the light and to perceive objects in their right forms; I distinguished the insect from the herb, and by degrees, one herb from another.</p>
+<article id="lit">
 
-                <p>It was on a dreary night of November that I beheld the accomplishment of my toils. With an anxiety that almost amounted to agony, I collected the instruments of life around me, that I might infuse a spark of being into the lifeless thing that lay at my feet. It was already one in the morning; the rain pattered dismally against the panes, and my candle was nearly burnt out.</p>
+    <h2>Image Hover Effects: Making Websites More Interactive</h2>
 
-                <p>The summer months passed while I was thus engaged, heart and soul, in one pursuit. It was a most beautiful season; never did the fields bestow a more plentiful harvest or the vines yield a more luxuriant vintage, but my eyes were insensible to the charms of nature. And the same feelings which made me neglect the scenes around me caused me also to forget those friends who were so many miles absent.</p>
-            </div>
-        </article>
+    <div>
+
+        <h3>Introduction</h3>
+
+        <p>
+            Images are important part of the design of a website because they help to provide information and attract the attention because it makes it look more visually interesting. However, the images do not always have to remain the same when we visit a webpage because with web developers can create image hover effects that change the appearance of an image when a visitor moves their mouse pointer over it. These effects can make a website feel more interactive while improving the overall user experience.
+        </p>
+
+        <p>
+            An image hover effect helps developers to change an image's size, brightness, opacity, color, or position when the user places their pointer over it. This is commonly used in photo galleries, online stores, portfolios, and other websites that display photographs or products.
+        </p>
+
+        <h3>How Image Hover Effects Work</h3>
+
+        <p>
+            One of the most important CSS features used to create hover effects is the <code>:hover</code> pseudo-class. According to MDN Web Docs, this pseudo-class selects an element when a user interacts with it using a pointing device, such as a mouse. In simple terms, the browser recognizes when the mouse pointer moves over an element and applies the CSS styles assigned to its hover state.
+        </p>
+
+        <p>
+            For example, a developer can make an image become slightly bigger when someone moves their mousse over it. This can be done with the CSS <code>transform</code> property and the <code>scale()</code> function. The scale function changes the size of an element without requiring the developer to create a second image.
+        </p>
+
+        <p>
+            Another useful property is transition <code>transition</code>. This transition property controls how smoothly a visual change happens. Without a transition, an image may immediately become larger when the user hovers over it. The change happens gradually, creating a more polished effect when adding this transition in effect making it look smoother and more natural.
+        </p>
+
+        <p>
+            According to MDN Web Docs, transitions allow developers to control the movement between two different CSS states allowing the developers to apply styles based on the state of an element. Developers can adjust the duration and timing of the transition to determine how quickly or slowly the effect happens these properties make it possible to create interactive effects without needing JavaScript. The web.dev CSS Transitions guide also explains how transitions can be triggered by user interactions such as hovering over an element.
+        </p>
+
+        <h3>How Image Hover Effects Are Used</h3>
+
+        <p>
+            Image hover effects are useful in many types of websites. One common example is an online shopping website. When a customer moves their mouse over one of the product photographs, the image might become larger or slightly brighter. This helps draw attention to the product and makes the shopping experience more interesting and interactive.
+        </p>
+
+        <p>
+            Another example is a photography portfolio. A photographer can use hover effects to highlight individual photographs in a gallery. The image might zoom in slightly, display a shadow, or change its opacity. This gives visitors visual feedback and encourages them to explore the photographs.
+        </p>
+
+        <p>
+            Hover effects can also be used on personal websites. For example, a student creating an About Me website can apply a small zoom effect to photographs in a gallery. This is a simple way to demonstrate CSS skills while making the website more engaging.
+        </p>
+
+        <p>
+            However, these effects should be used carefully. Too much movement or overly dramatic changes can distract visitors from the actual content. The effect should support the design rather than take attention away from it. Developers should also consider accessibility because touchscreen devices do not always support hover interactions in the same way as desktop computers. Important information should never be available only through hovering.
+        </p>
+
+        <h3>Visual Examples and CSS Implementation</h3>
+
+        <p>
+            For my website, I chose to demonstrate image hover effects using photographs. The first example uses a zoom effect meaning that when a visitor moves their mouse over a photograph, the image becomes slightly larger. When the pointer moves away, the image returns to its original size. This effect can be created using the following CSS. When visitors move their mouse pointer over one of the photographs, the image becomes slightly larger. This zoom effect is created using the CSS :hover pseudo-class, the transform: scale() property, and the transition property. It demonstrates how a simple CSS effect can make images more interactive and attract the visitor's attention.
+        </p>
+
+        <p>
+            This effect can be created using the following CSS:
+        </p>
+
+        <pre><code>
+#gallery img {
+    transition: transform 0.3s ease;
+}
+
+#gallery img:hover {
+    transform: scale(1.05);
+    cursor: pointer;
+}
+        </code></pre>
+
+        <p>
+            The transition property makes the zoom effect happen smoothly, while transform: scale(1.05) increases the image size when the visitor moves the mouse over it. The cursor: pointer property also changes the mouse cursor when hovering over the image.
+        </p>
+
+        <h3>Conclusion</h3>
+
+        <p>
+            Image hover effects are a useful and simple technique in web development that allows developers to make the images more interactive through CSS properties such as <code>:hover</code>, <code>transform</code>, and <code>transition</code>. These effects are commonly used in online stores, photography portfolios, and personal websites to create visual interest and provide feedback to visitors.
+        </p>
+
+        <p>
+            While working on this topic I learned how CSS can improve and change the way an image looks based on the user interaction. I also learned that the transitions could make these changes smoother and that the hover effects should be developed with the accessibility and usability in mind. Adding these effects into my website, I can demonstrate a practical use of CSS at the same time I am able in making my About Me website more appealing and engaging.
+        </p>
+
+        <h3>References</h3>
+
+        <ol>
+            <li>
+                MDN Web Docs.
+                <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/Pseudo-classes" target="_blank">
+                    "Pseudo-classes – CSS."
+                </a>
+            </li>
+
+            <li>
+                MDN Web Docs.
+                <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/transition" target="_blank">
+                    "transition – CSS."
+                </a>
+            </li>
+
+            <li>
+                web.dev.
+                <a href="https://web.dev/learn/css/transitions" target="_blank">
+                    "Transitions."
+                </a>
+            </li>
+        </ol>
+
+    </div>
+
+</article>
         <section id="video">
     <h2>A Short Video:</h2>
     <iframe id="myVideo" width="560" height="315" src="https://www.youtube.com/embed/iJjx0T3_pnQ?si=vKFcRoe_axyt-e43" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>

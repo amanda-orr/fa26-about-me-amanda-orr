@@ -10,7 +10,7 @@ This project allowed me to practice all the several important web development sk
 Biography: I learned and developed the way to how organize my personal information using HTML headings, paragraphs, and sections.
 - Hobbies: I practiced creating the lists and styling them with CSS. 
 - Photo Gallery: I learned how to insert images, use figure and figcaption elements, and organize photographs using CSS Grid and Flexbox.
-- Frankenstein Excerpt: I practiced presenting longer text, organizing literary content, and styling typography.
+- Image Hover Effects: I researched how CSS hover effects work and demonstrated a zoom effect using the photographs in my photo gallery.
 - Video: I learned how to embed a YouTube video using an iframe and make it responsive for different screen sizes.
 - Contact Form: I practiced creating forms with input fields, labels, dropdown menus, radio buttons, and a submit button.
 
@@ -60,8 +60,12 @@ Responsive images and video to help multimedia content fit different devices.
 
 The design includes adjustments for mobile phones, tablets, and larger desktop screens to make the website easier to navigate and read
 ## Citations
+- Research Sources:
+MDN Web Docs. CSS Pseudo-classes
 
+MDN Web Docs. CSS transition property
 
+web.dev. CSS Transitions
 - Google Fonts. IBM Plex Serif and PT Serif. https://fonts.google.com/
 - YouTube. Embedded video used in the video section. https://www.youtube.com/watch?v=iJjx0T3_pnQ
 - My own personal photographs used in the Photo Gallery.
