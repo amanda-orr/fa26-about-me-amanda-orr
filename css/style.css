@@ -1,3 +1,4 @@
+/* General Page Styling */
 body{
     font-family:'IBM Plex Serif';
     background-color:#D7A371;
@@ -19,7 +20,7 @@ h1{
 header{
     text-align:center;
 }
-    
+   /* Hero Section and Footer */ 
     #hero, footer{
     color:#B0EEFF;
     border: 2px solid #1D3A42;
@@ -31,10 +32,11 @@ header{
 #hero img{
     width: 200px; 
 }
-
+/* Bio Section */
 #bio{
     text-align:center
 }
+/* Hobbies Section */
 #hobbies{
     text-align:center;
     padding: 40px;
@@ -74,6 +76,7 @@ header{
     list-style: none;
     padding: 0;
 }
+/* Image Gallery */
 #gallery{ 
     border: 2px solid #196B82;
     margin-bottom: 4rem;
@@ -96,6 +99,7 @@ header{
     grid-template-columns: 2fr 1fr;
     border: 1px solid #aaa;
 }
+/* Literature Section */
 #lit{
     border: 2px solid #196B82;
     margin-bottom: 2rem;
@@ -118,6 +122,7 @@ header{
     padding: 1px 2px;
     margin-right: 4px;
 }
+/* Main Content Layout */
 main {
     max-width: 1200px;
     margin: 0 auto;
