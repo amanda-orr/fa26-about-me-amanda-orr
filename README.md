@@ -59,6 +59,9 @@ Media Queries to adjust the layout for different screen sizes.
 Responsive images and video to help multimedia content fit different devices.
 
 The design includes adjustments for mobile phones, tablets, and larger desktop screens to make the website easier to navigate and read
+
+## Nav Bar 
+I added a navigation bar to my website with links to my Bio, Gallery, Blog, and Contact Me sections. I also added my logo and a hamburger menu for mobile devices. I used HTML and CSS to make the hamburger menu open and close when clicked. On desktop, the links are displayed horizontally. I also added hover effects to make the navigation links look better when visitors move their mouse over them.
 ## Citations
 - Research Sources:
 MDN Web Docs. CSS Pseudo-classes

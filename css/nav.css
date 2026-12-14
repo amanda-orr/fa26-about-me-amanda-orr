@@ -1,109 +1,87 @@
+
 /* make scrolling smooth */
-html{
-    scroll-behavior:smooth;
+html {
+    scroll-behavior: smooth;
 }
 
-/* 
- get rid of padding & sizing on body so
- header is at top
-*/
-body{ 
+/* body */
+body {
     box-sizing: border-box;
-    padding:0;
-    margin:0;
-
+    padding: 0;
+    margin: 0;
 }
 
-/* add some padding back to rest of page */
-main{
-padding: 2vw;
+/* main content */
+main {
+    padding: 2vw;
 }
 
 /* navbar */
-.navbar{
-    background-color:#333;
+.navbar {
+    background-color: #333;
     color: whitesmoke;
-    display:flex;
+    display: flex;
     flex-direction: column;
     font-size: 1.5rem;
     margin-bottom: 1rem;
     padding: 1rem;
-
 }
 
-
 /* logo */
-
 .logo {
     display: flex;
     align-items: center;
-
-}
-.logo img{
-    height: 6vw;
-    width: 6vw;
-
-
-}
-.logo h1{
-font-size: 1.2rem;
-
 }
 
-/* navigation list */
-.navbar-links li {
-    list-style: none;
+.logo img {
+    height: 150px;
+    width: 150px;
+    object-fit: contain;
+}
+
+.logo h1 {
+    font-size: 1.2rem;
+}
+
+
+/* hamburger menu */
+.nav__checkbox {
+    display: none;
+}
+
+.nav__toggle {
     display: block;
-    padding: 0.5rem 0;
-}
-
-/*  
- style all a tags in header 
- and then on hover
-*/
-
-.navbar-links a{ 
-    color: whitesmoke;
-    background-color: #333;
     font-size: 2rem;
-    padding: 1rem 1.25rem;
-    letter-spacing: 2px;
+    color: whitesmoke;
+    cursor: pointer;
+    align-self: flex-end;
+    margin-top: -3rem;
+}
+
+.close-icon {
+    display: none;
+}
+
+.navbar-links {
+    display: none;
+    list-style: none;
+    padding-left: 0;
+}
+
+/* show menu when checkbox is checked */
+.nav__checkbox:checked ~ .navbar-links {
+    display: block;
+}
+
+/* change hamburger icon to X */
+.nav__checkbox:checked ~ .nav__toggle .menu-icon {
+    display: none;
+}
+
+.nav__checkbox:checked ~ .nav__toggle .close-icon {
+    display: inline;
+}
+.navbar-links a {
+    color: white;
     text-decoration: none;
-    display: inline-block;
-
-}
-.navbar-links a:hover,
-.navbar-links a:focus{
-color: #333;
-background-color: whitesmoke;
-border-radius: 10px;
-outline: none;
-}
-
-
-
-
-
-
-/* 
-media query for non-mobile nav bar
-min-width set to width of nav elements 
-such that no text wraps 
-*/
-@media screen and (min-width:60rem){
-    /* .navbar-links{
-        display: flex;
-        flex-direction: row;
-        justify-content: space-between;
-
-    } */
-    .navbar{
-        flex-direction: row;
-        justify-content:space-between;
-    
-    }
-    .navbar ul{
-        display: flex;
-        justify-content: space-between;
-    }
 }
